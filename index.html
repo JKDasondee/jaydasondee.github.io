@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jay Dasondee — ML Engineer</title>
-  <meta name="description" content="ML engineer building production ML systems. NLP, hallucination detection, applied ML, Go, Python.">
-  <meta property="og:title" content="Jay Dasondee — ML Engineer">
-  <meta property="og:description" content="I build ML systems that ship. Hallucination detection, NLI pipelines, retrieval systems.">
+  <title>Jay Dasondee - Applied ML / Quant Systems</title>
+  <meta name="description" content="Applied ML engineer building LLM reliability, forecasting, portfolio scoring, and quantitative research tooling in Python and Go.">
+  <meta property="og:title" content="Jay Dasondee - Applied ML / Quant Systems">
+  <meta property="og:description" content="LLM reliability, forecasting, portfolio scoring, and systems-style ML work in Python and Go.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jkdasondee.github.io">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Jay Dasondee — ML Engineer">
+  <meta name="twitter:title" content="Jay Dasondee - Applied ML / Quant Systems">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -29,6 +29,8 @@
             border: '#262626',
             accent: '#3b82f6',
             live: '#22c55e',
+            research: '#f59e0b',
+            alpha: '#a1a1aa',
           },
         },
       },
@@ -37,24 +39,42 @@
   <style>
     @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
     .blink { animation: blink 1.2s step-end infinite; }
-    .card:hover { transform: scale(1.01); box-shadow: 0 0 0 1px rgba(59,130,246,0.3); }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(59,130,246,0.3); }
     .card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
     .pill { font-size: 0.65rem; padding: 2px 8px; border-radius: 9999px; border: 1px solid #262626; color: #a1a1aa; }
   </style>
 </head>
 <body class="bg-bg text-neutral-400 font-sans antialiased">
-  <main class="max-w-3xl mx-auto px-6 py-20">
+  <main class="max-w-4xl mx-auto px-6 py-20">
 
-    <header class="mb-20">
+    <header class="mb-18">
       <h1 class="font-mono text-3xl text-neutral-100 font-bold tracking-tight">Jay Dasondee</h1>
-      <p class="mt-3 text-accent text-lg font-medium">ML Engineer</p>
-      <p class="mt-2 text-neutral-500 text-sm leading-relaxed max-w-lg">I build ML systems that ship. Python / NLP / Applied ML / Go<span class="blink text-accent ml-1">_</span></p>
-      <div class="flex gap-5 mt-5 text-sm font-mono">
+      <p class="mt-3 text-accent text-lg font-medium">Applied ML / Quant Systems</p>
+      <p class="mt-2 text-neutral-500 text-sm leading-relaxed max-w-2xl">I build production-facing ML systems and quantitative research tooling in Python and Go. Current themes: LLM reliability, forecasting, portfolio scoring, and from-scratch algorithm implementations.<span class="blink text-accent ml-1">_</span></p>
+      <div class="flex gap-5 mt-5 text-sm font-mono flex-wrap">
         <a href="https://github.com/JKDasondee" class="text-neutral-500 hover:text-accent transition-colors">GitHub</a>
         <a href="https://linkedin.com/in/jkdasondee" class="text-neutral-500 hover:text-accent transition-colors">LinkedIn</a>
         <a href="mailto:jkdasondee@gmail.com" class="text-neutral-500 hover:text-accent transition-colors">Email</a>
       </div>
     </header>
+
+    <section class="mb-16">
+      <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Current Direction</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+        <div class="card bg-surface border border-border rounded-lg p-5">
+          <p class="font-mono text-neutral-100 mb-2">LLM Reliability</p>
+          <p class="text-neutral-500 leading-relaxed">Claim extraction, evidence retrieval, NLI scoring, and evaluation harnesses that make model quality inspectable.</p>
+        </div>
+        <div class="card bg-surface border border-border rounded-lg p-5">
+          <p class="font-mono text-neutral-100 mb-2">Quant Research</p>
+          <p class="text-neutral-500 leading-relaxed">Forecasting, portfolio scoring, backtesting guard rails, and research code that is explicit about assumptions and failure modes.</p>
+        </div>
+        <div class="card bg-surface border border-border rounded-lg p-5">
+          <p class="font-mono text-neutral-100 mb-2">Systems First ML</p>
+          <p class="text-neutral-500 leading-relaxed">Go and Python projects where data ingestion, reproducibility, and implementation details matter as much as the model itself.</p>
+        </div>
+      </div>
+    </section>
 
     <section class="mb-16">
       <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Projects</h2>
@@ -65,7 +85,7 @@
             <span class="font-mono text-sm text-neutral-100 font-medium">hallucination-detector</span>
             <span class="flex items-center gap-1.5 text-xs text-live"><span class="w-1.5 h-1.5 bg-live rounded-full inline-block"></span>Active</span>
           </div>
-          <p class="text-neutral-500 text-xs leading-relaxed mb-3">Detect hallucinations in LLM outputs. Claim extraction, NLI verification, evidence retrieval pipeline.</p>
+          <p class="text-neutral-500 text-xs leading-relaxed mb-3">Claim extraction, evidence retrieval, and NLI scoring for LLM outputs. Packaged as a research-grade Python project with tests, CI, and FastAPI serving.</p>
           <div class="flex flex-wrap gap-1.5 mb-3">
             <span class="pill">spaCy</span>
             <span class="pill">DeBERTa</span>
@@ -74,7 +94,7 @@
             <span class="pill">Python</span>
           </div>
           <div class="font-mono text-xs text-neutral-500 mb-3">
-            <span class="text-neutral-300">F1:</span> 96.8% &nbsp; <span class="text-neutral-300">Precision:</span> 100% &nbsp; <span class="text-neutral-300">Recall:</span> 93.8% <span class="text-neutral-600">(30-item eval)</span>
+            <span class="text-neutral-300">Benchmark:</span> F1 96.8% on a 30-item sanity set <span class="text-neutral-600">(larger public evals pending)</span>
           </div>
           <div class="flex gap-3 text-xs font-mono">
             <a href="https://github.com/JKDasondee/hallucination-detector" class="text-accent hover:underline">Code</a>
@@ -83,10 +103,31 @@
 
         <div class="card bg-surface border border-border rounded-lg p-5">
           <div class="flex items-center justify-between mb-2">
-            <span class="font-mono text-sm text-neutral-100 font-medium">strategy-predictor</span>
+            <span class="font-mono text-sm text-neutral-100 font-medium">community-signal-engine</span>
             <span class="flex items-center gap-1.5 text-xs text-live"><span class="w-1.5 h-1.5 bg-live rounded-full inline-block"></span>Active</span>
           </div>
-          <p class="text-neutral-500 text-xs leading-relaxed mb-3">LSTM + N-BEATS + XGBoost ensemble for DeFi yield prediction. Trained on real market data.</p>
+          <p class="text-neutral-500 text-xs leading-relaxed mb-3">Quant scoring engine for community portfolios. Computes Sharpe, CVaR, drawdown, herding, correlation, and frontier-distance metrics, then generates user-facing feedback.</p>
+          <div class="flex flex-wrap gap-1.5 mb-3">
+            <span class="pill">Python</span>
+            <span class="pill">SQLite</span>
+            <span class="pill">SciPy</span>
+            <span class="pill">Discord.py</span>
+            <span class="pill">Ollama</span>
+          </div>
+          <div class="font-mono text-xs text-neutral-500 mb-3">
+            <span class="text-neutral-300">Coverage:</span> 364 portfolios scored with a 9-factor model
+          </div>
+          <div class="flex gap-3 text-xs font-mono">
+            <a href="https://github.com/JKDasondee/community-signal-engine" class="text-accent hover:underline">Code</a>
+          </div>
+        </div>
+
+        <div class="card bg-surface border border-border rounded-lg p-5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-sm text-neutral-100 font-medium">strategy-predictor</span>
+            <span class="flex items-center gap-1.5 text-xs text-research"><span class="w-1.5 h-1.5 bg-research rounded-full inline-block"></span>Research</span>
+          </div>
+          <p class="text-neutral-500 text-xs leading-relaxed mb-3">Forecasting lab for DeFi and major base-asset returns. Compares baselines, tree models, LSTM, N-BEATS, and ensemble variants, then exposes a thin Go inference API.</p>
           <div class="flex flex-wrap gap-1.5 mb-3">
             <span class="pill">PyTorch</span>
             <span class="pill">XGBoost</span>
@@ -94,7 +135,7 @@
             <span class="pill">Go API</span>
           </div>
           <div class="font-mono text-xs text-neutral-500 mb-3">
-            <span class="text-neutral-300">Models:</span> LSTM, N-BEATS, tree ensemble &nbsp;<span class="text-neutral-600">(RMSE / R\u00b2 / Dir Acc reporting)</span>
+            <span class="text-neutral-300">Data:</span> DefiLlama + CoinGecko <span class="text-neutral-600">with RMSE / MAE / R² / directional-accuracy reporting</span>
           </div>
           <div class="flex gap-3 text-xs font-mono">
             <a href="https://github.com/JKDasondee/strategy-predictor" class="text-accent hover:underline">Code</a>
@@ -104,9 +145,9 @@
         <div class="card bg-surface border border-border rounded-lg p-5">
           <div class="flex items-center justify-between mb-2">
             <span class="font-mono text-sm text-neutral-100 font-medium">wbc</span>
-            <span class="flex items-center gap-1.5 text-xs text-live"><span class="w-1.5 h-1.5 bg-live rounded-full inline-block"></span>Active</span>
+            <span class="flex items-center gap-1.5 text-xs text-alpha"><span class="w-1.5 h-1.5 bg-alpha rounded-full inline-block"></span>Alpha</span>
           </div>
-          <p class="text-neutral-500 text-xs leading-relaxed mb-3">On-chain wallet behavior clustering. K-means + HDBSCAN from scratch in Go. Etherscan ingestion.</p>
+          <p class="text-neutral-500 text-xs leading-relaxed mb-3">On-chain wallet behavior clustering in Go. Etherscan ingestion, SQLite storage, feature extraction, and from-scratch K-means / HDBSCAN for exploratory profiling.</p>
           <div class="flex flex-wrap gap-1.5 mb-3">
             <span class="pill">Go</span>
             <span class="pill">K-means</span>
@@ -114,27 +155,10 @@
             <span class="pill">SQLite</span>
           </div>
           <div class="font-mono text-xs text-neutral-500 mb-3">
-            <span class="text-neutral-300">Clustering:</span> 3 behavioral archetypes identified
+            <span class="text-neutral-300">Focus:</span> inspectable behavioral features instead of black-box labels
           </div>
           <div class="flex gap-3 text-xs font-mono">
             <a href="https://github.com/JKDasondee/wbc" class="text-accent hover:underline">Code</a>
-          </div>
-        </div>
-
-        <div class="card bg-surface border border-border rounded-lg p-5">
-          <div class="flex items-center justify-between mb-2">
-            <span class="font-mono text-sm text-neutral-100 font-medium">community-signal-engine</span>
-            <span class="flex items-center gap-1.5 text-xs text-neutral-600"><span class="w-1.5 h-1.5 bg-neutral-600 rounded-full inline-block"></span>Stable</span>
-          </div>
-          <p class="text-neutral-500 text-xs leading-relaxed mb-3">Real-time community portfolio intelligence. Scrapes, scores, and ranks user strategies across DeFi.</p>
-          <div class="flex flex-wrap gap-1.5 mb-3">
-            <span class="pill">Python</span>
-            <span class="pill">SQLite</span>
-            <span class="pill">Discord.py</span>
-            <span class="pill">Ollama</span>
-          </div>
-          <div class="flex gap-3 text-xs font-mono">
-            <a href="https://github.com/JKDasondee/community-signal-engine" class="text-accent hover:underline">Code</a>
           </div>
         </div>
 
@@ -164,23 +188,27 @@
     </section>
 
     <section class="mb-16">
-      <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Skills</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-xs">
+      <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Stack</h2>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-xs">
         <div>
-          <p class="text-neutral-500 font-mono mb-2">ML / DL</p>
+          <p class="text-neutral-500 font-mono mb-2">ML</p>
           <p class="text-neutral-300 leading-relaxed">PyTorch, scikit-learn, HuggingFace, spaCy, sentence-transformers, XGBoost</p>
         </div>
         <div>
           <p class="text-neutral-500 font-mono mb-2">NLP</p>
-          <p class="text-neutral-300 leading-relaxed">NLI, NER, embeddings, cross-encoders, RAG, text classification</p>
+          <p class="text-neutral-300 leading-relaxed">NLI, claim extraction, embeddings, retrieval, text classification</p>
         </div>
         <div>
-          <p class="text-neutral-500 font-mono mb-2">Engineering</p>
-          <p class="text-neutral-300 leading-relaxed">Go, Python, TypeScript, FastAPI, Docker, GitHub Actions, PostgreSQL</p>
+          <p class="text-neutral-500 font-mono mb-2">Quant</p>
+          <p class="text-neutral-300 leading-relaxed">Forecasting, risk metrics, portfolio scoring, backtest thinking, factor-style evaluation</p>
+        </div>
+        <div>
+          <p class="text-neutral-500 font-mono mb-2">Systems</p>
+          <p class="text-neutral-300 leading-relaxed">Go, Python, FastAPI, Docker, GitHub Actions, SQLite, PostgreSQL</p>
         </div>
         <div>
           <p class="text-neutral-500 font-mono mb-2">Data</p>
-          <p class="text-neutral-300 leading-relaxed">FAISS, ChromaDB, MLflow, pandas, NumPy, data pipelines</p>
+          <p class="text-neutral-300 leading-relaxed">FAISS, ChromaDB, pandas, NumPy, Parquet, API ingestion pipelines</p>
         </div>
       </div>
     </section>
@@ -189,26 +217,26 @@
       <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Experience</h2>
       <div class="bg-surface border border-border rounded-lg p-5">
         <div class="flex items-baseline justify-between mb-2">
-          <span class="text-neutral-100 text-sm font-medium">Community Ops Engineer</span>
-          <span class="text-neutral-600 text-xs font-mono">2024 &ndash; 2026</span>
+          <span class="text-neutral-100 text-sm font-medium">Community Operations Engineer</span>
+          <span class="text-neutral-600 text-xs font-mono">2024 - 2026</span>
         </div>
-        <p class="text-neutral-500 text-xs mb-3">Glider.Fi <span class="text-neutral-600">(Dragonfly Capital)</span></p>
+        <p class="text-neutral-500 text-xs mb-3">Glider.Fi</p>
         <ul class="text-neutral-400 text-xs space-y-1.5 leading-relaxed">
-          <li>Built ML-powered outreach automation (Python, scikit-learn, OpenCV) reaching 100K+ users with 90%+ delivery rate</li>
-          <li>Designed data pipelines ingesting from 7 sources (Discord, Slack, X, on-chain) for weekly analytics with trend analysis</li>
-          <li>Scaled community 0 to 44K members. Built support platform with AI chatbot reducing first-response time 40%</li>
-          <li>Automated classification workflows for ticket triage using severity scoring and structured escalation</li>
+          <li>Built ML-assisted outreach and support tooling in Python for campaign automation, verification, and response workflows.</li>
+          <li>Designed data pipelines across Discord, Slack, X, and on-chain sources for weekly analytics and leadership reporting.</li>
+          <li>Built automation around classification, routing, and support triage rather than manual queue handling.</li>
+          <li>Operated close to product and user problems, which is where most of the project ideas on this page came from.</li>
         </ul>
       </div>
     </section>
 
     <section class="mb-16">
       <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Open Source</h2>
-      <p class="text-sm">Contributed to <a href="https://github.com/chroma-core/chroma/pull/6851" class="text-accent hover:underline font-mono text-xs">chroma-core/chroma</a> <span class="text-neutral-600">&mdash; regex documentation for full-text search</span></p>
+      <p class="text-sm">Contributed to <a href="https://github.com/chroma-core/chroma/pull/6851" class="text-accent hover:underline font-mono text-xs">chroma-core/chroma</a> <span class="text-neutral-600">- regex documentation for full-text search</span></p>
     </section>
 
     <footer class="pt-8 border-t border-border">
-      <div class="flex gap-6 text-xs font-mono">
+      <div class="flex gap-6 text-xs font-mono flex-wrap">
         <a href="https://github.com/JKDasondee" class="text-neutral-600 hover:text-accent transition-colors">GitHub</a>
         <a href="https://linkedin.com/in/jkdasondee" class="text-neutral-600 hover:text-accent transition-colors">LinkedIn</a>
         <a href="mailto:jkdasondee@gmail.com" class="text-neutral-600 hover:text-accent transition-colors">Email</a>
