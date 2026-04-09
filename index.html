@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jay Dasondee - Applied ML / Quant Systems</title>
-  <meta name="description" content="Applied ML engineer building LLM reliability, forecasting, portfolio scoring, and quantitative research tooling in Python and Go.">
-  <meta property="og:title" content="Jay Dasondee - Applied ML / Quant Systems">
-  <meta property="og:description" content="LLM reliability, forecasting, portfolio scoring, and systems-style ML work in Python and Go.">
+  <title>Jay Dasondee — Quant Systems / Market Microstructure</title>
+  <meta name="description" content="Quantitative systems, market microstructure research, and applied ML. Order-book dynamics, market making, and honest evaluation in Python and Go.">
+  <meta property="og:title" content="Jay Dasondee — Quant Systems / Market Microstructure">
+  <meta property="og:description" content="Order-book research, market making, and ML systems with honest evaluation. Python and Go.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jkdasondee.github.io">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Jay Dasondee - Applied ML / Quant Systems">
+  <meta name="twitter:title" content="Jay Dasondee — Quant Systems / Market Microstructure">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -42,6 +42,7 @@
     .card:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(59,130,246,0.3); }
     .card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
     .pill { font-size: 0.65rem; padding: 2px 8px; border-radius: 9999px; border: 1px solid #262626; color: #a1a1aa; }
+    .flagship { box-shadow: 0 0 0 1px rgba(59,130,246,0.25); }
   </style>
 </head>
 <body class="bg-bg text-neutral-400 font-sans antialiased">
@@ -49,8 +50,8 @@
 
     <header class="mb-18">
       <h1 class="font-mono text-3xl text-neutral-100 font-bold tracking-tight">Jay Dasondee</h1>
-      <p class="mt-3 text-accent text-lg font-medium">Applied ML / Quant Systems</p>
-      <p class="mt-2 text-neutral-500 text-sm leading-relaxed max-w-2xl">I build production-facing ML systems and quantitative research tooling in Python and Go. Current themes: LLM reliability, forecasting, portfolio scoring, and from-scratch algorithm implementations.<span class="blink text-accent ml-1">_</span></p>
+      <p class="mt-3 text-accent text-lg font-medium">Quant Systems · Market Microstructure</p>
+      <p class="mt-2 text-neutral-500 text-sm leading-relaxed max-w-2xl">Order-book research, market making, and ML systems with honest evaluation. Python and Go. Competitive programmer — CodeChef 6★, LeetCode Guardian, AtCoder global rank 93.<span class="blink text-accent ml-1">_</span></p>
       <div class="flex gap-5 mt-5 text-sm font-mono flex-wrap">
         <a href="https://github.com/JKDasondee" class="text-neutral-500 hover:text-accent transition-colors">GitHub</a>
         <a href="https://linkedin.com/in/jkdasondee" class="text-neutral-500 hover:text-accent transition-colors">LinkedIn</a>
@@ -62,22 +63,46 @@
       <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Current Direction</h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
         <div class="card bg-surface border border-border rounded-lg p-5">
-          <p class="font-mono text-neutral-100 mb-2">LLM Reliability</p>
-          <p class="text-neutral-500 leading-relaxed">Claim extraction, evidence retrieval, NLI scoring, and evaluation harnesses that make model quality inspectable.</p>
+          <p class="font-mono text-neutral-100 mb-2">Microstructure &amp; Execution</p>
+          <p class="text-neutral-500 leading-relaxed">Order-book dynamics, optimal market making, queue position, adverse selection, and walk-forward backtesting on real L2 data.</p>
         </div>
         <div class="card bg-surface border border-border rounded-lg p-5">
-          <p class="font-mono text-neutral-100 mb-2">Quant Research</p>
-          <p class="text-neutral-500 leading-relaxed">Forecasting, portfolio scoring, backtesting guard rails, and research code that is explicit about assumptions and failure modes.</p>
+          <p class="font-mono text-neutral-100 mb-2">Applied ML with Honest Evaluation</p>
+          <p class="text-neutral-500 leading-relaxed">Claim extraction, NLI scoring, portfolio scoring, and evaluation harnesses that expose assumptions, leakage, and failure modes.</p>
         </div>
         <div class="card bg-surface border border-border rounded-lg p-5">
-          <p class="font-mono text-neutral-100 mb-2">Systems First ML</p>
-          <p class="text-neutral-500 leading-relaxed">Go and Python projects where data ingestion, reproducibility, and implementation details matter as much as the model itself.</p>
+          <p class="font-mono text-neutral-100 mb-2">Systems Engineering</p>
+          <p class="text-neutral-500 leading-relaxed">Python and Go projects where latency, data ingestion, and reproducibility matter as much as the model itself.</p>
         </div>
       </div>
     </section>
 
     <section class="mb-16">
-      <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Projects</h2>
+      <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Flagship</h2>
+      <div class="card bg-surface border border-border rounded-lg p-5 flagship">
+        <div class="flex items-center justify-between mb-2">
+          <span class="font-mono text-sm text-neutral-100 font-medium">av-stoikov-mm</span>
+          <span class="flex items-center gap-1.5 text-xs text-research"><span class="w-1.5 h-1.5 bg-research rounded-full inline-block"></span>In progress</span>
+        </div>
+        <p class="text-neutral-500 text-xs leading-relaxed mb-3">Reproduction of Avellaneda &amp; Stoikov (2008) "High-frequency trading in a limit order book" on real Bybit BTCUSDT Level-2 orderbook data via <span class="font-mono text-neutral-300">hftbacktest</span>. Walk-forward evaluation with inventory-risk and adverse-selection decomposition, queue-position-aware fill modeling, and per-regime parameter recalibration.</p>
+        <div class="flex flex-wrap gap-1.5 mb-3">
+          <span class="pill">Python</span>
+          <span class="pill">hftbacktest</span>
+          <span class="pill">Bybit L2</span>
+          <span class="pill">Polars</span>
+          <span class="pill">NumPy</span>
+        </div>
+        <div class="font-mono text-xs text-neutral-500 mb-3">
+          <span class="text-neutral-300">Status:</span> scaffold pushed <span class="text-neutral-600">(walk-forward results pending — v0.1.0 in progress)</span>
+        </div>
+        <div class="flex gap-3 text-xs font-mono">
+          <a href="https://github.com/JKDasondee/av-stoikov-mm" class="text-accent hover:underline">Code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-16">
+      <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Applied ML &amp; Quant</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 
         <div class="card bg-surface border border-border rounded-lg p-5">
@@ -121,6 +146,13 @@
             <a href="https://github.com/JKDasondee/community-signal-engine" class="text-accent hover:underline">Code</a>
           </div>
         </div>
+
+      </div>
+    </section>
+
+    <section class="mb-16">
+      <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Research / Alpha</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 
         <div class="card bg-surface border border-border rounded-lg p-5">
           <div class="flex items-center justify-between mb-2">
@@ -191,16 +223,12 @@
       <h2 class="font-mono text-xs text-neutral-600 uppercase tracking-widest mb-6">Stack</h2>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-xs">
         <div>
+          <p class="text-neutral-500 font-mono mb-2">Quant</p>
+          <p class="text-neutral-300 leading-relaxed">hftbacktest, walk-forward evaluation, risk metrics, portfolio scoring, factor analysis</p>
+        </div>
+        <div>
           <p class="text-neutral-500 font-mono mb-2">ML</p>
           <p class="text-neutral-300 leading-relaxed">PyTorch, scikit-learn, HuggingFace, spaCy, sentence-transformers, XGBoost</p>
-        </div>
-        <div>
-          <p class="text-neutral-500 font-mono mb-2">NLP</p>
-          <p class="text-neutral-300 leading-relaxed">NLI, claim extraction, embeddings, retrieval, text classification</p>
-        </div>
-        <div>
-          <p class="text-neutral-500 font-mono mb-2">Quant</p>
-          <p class="text-neutral-300 leading-relaxed">Forecasting, risk metrics, portfolio scoring, backtest thinking, factor-style evaluation</p>
         </div>
         <div>
           <p class="text-neutral-500 font-mono mb-2">Systems</p>
@@ -208,7 +236,11 @@
         </div>
         <div>
           <p class="text-neutral-500 font-mono mb-2">Data</p>
-          <p class="text-neutral-300 leading-relaxed">FAISS, ChromaDB, pandas, NumPy, Parquet, API ingestion pipelines</p>
+          <p class="text-neutral-300 leading-relaxed">Polars, pandas, NumPy, Parquet, FAISS, ChromaDB, API ingestion pipelines</p>
+        </div>
+        <div>
+          <p class="text-neutral-500 font-mono mb-2">NLP</p>
+          <p class="text-neutral-300 leading-relaxed">NLI, claim extraction, embeddings, retrieval, text classification</p>
         </div>
       </div>
     </section>
