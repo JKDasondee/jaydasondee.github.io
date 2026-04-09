@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jay Dasondee</title>
-  <meta name="description" content="ML/NLP systems engineer. Building tools for LLM reliability.">
+  <title>Jay Dasondee — ML Systems Engineer</title>
+  <meta name="description" content="ML systems engineer building LLM reliability tools. spaCy, DeBERTa, PyTorch, Go.">
+  <meta property="og:title" content="Jay Dasondee">
+  <meta property="og:description" content="ML systems engineer. Hallucination detection, NLI pipelines, competitive programming.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -17,99 +20,99 @@
             mono: ['JetBrains Mono', 'monospace'],
             sans: ['Inter', 'sans-serif'],
           },
+          colors: {
+            accent: '#22c55e',
+          },
         },
       },
     }
   </script>
+  <style>
+    @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
+    .blink { animation: blink 1.2s step-end infinite; }
+  </style>
 </head>
 <body class="bg-neutral-950 text-neutral-300 font-sans antialiased">
   <main class="max-w-2xl mx-auto px-6 py-20">
 
     <header class="mb-16">
       <h1 class="font-mono text-2xl text-neutral-100 font-bold">Jay Dasondee</h1>
-      <p class="mt-2 text-neutral-500">ML/NLP systems engineer</p>
-      <p class="text-neutral-600 text-sm mt-1">Valsad, Gujarat, India</p>
+      <p class="mt-2 text-accent">ML Systems <span class="blink">_</span></p>
+      <p class="text-neutral-600 text-sm mt-1">NLP / Go / Python / India</p>
     </header>
 
     <section class="mb-14">
       <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Now</h2>
       <p class="leading-relaxed">
-        Building <a href="https://github.com/JKDasondee/hallucination-detector" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400">hallucination-detector</a> &mdash;
-        a pip-installable library for detecting LLM hallucinations using entailment, entity verification, and source grounding.
+        Building <a href="https://github.com/JKDasondee/hallucination-detector" class="text-accent hover:underline font-mono text-sm">hallucination-detector</a> &mdash;
+        detect hallucinations in LLM outputs. Claim extraction (spaCy NER), NLI verification (DeBERTa cross-encoder), evidence retrieval (MiniLM embeddings). pip-installable.
       </p>
     </section>
 
     <section class="mb-14">
       <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Projects</h2>
-      <ul class="space-y-4">
-        <li>
-          <a href="https://github.com/JKDasondee/hallucination-detector" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400 font-mono text-sm">hallucination-detector</a>
-          <span class="text-neutral-500 ml-2">&mdash; LLM hallucination detection via NLI, entity overlap, and vector similarity</span>
-        </li>
-        <li>
-          <a href="https://github.com/JKDasondee/GliderBot" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400 font-mono text-sm">GliderBot</a>
-          <span class="text-neutral-500 ml-2">&mdash; RAG + LoRA DeFi community chatbot for Glider.Fi</span>
-        </li>
-        <li>
-          <a href="https://github.com/JKDasondee/jason" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400 font-mono text-sm">Jason</a>
-          <span class="text-neutral-500 ml-2">&mdash; 60-endpoint FastAPI platform for community moderation ops</span>
-        </li>
-        <li>
-          <a href="https://github.com/JKDasondee/drone-swarm" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400 font-mono text-sm">drone-swarm</a>
-          <span class="text-neutral-500 ml-2">&mdash; LLM-augmented drone swarm coordination for DRDO iDEX</span>
-        </li>
-      </ul>
+      <div class="space-y-4">
+        <div class="border border-neutral-800 rounded p-4 hover:border-neutral-700 transition-colors">
+          <a href="https://github.com/JKDasondee/hallucination-detector" class="text-neutral-100 font-mono text-sm hover:text-accent">hallucination-detector</a>
+          <span class="text-neutral-600 text-xs ml-2">Python</span>
+          <p class="text-neutral-500 text-sm mt-1">LLM hallucination detection. spaCy NER, DeBERTa NLI, MiniLM dense retrieval, FastAPI server.</p>
+        </div>
+        <div class="border border-neutral-800 rounded p-4 hover:border-neutral-700 transition-colors">
+          <a href="https://github.com/JKDasondee/strategy-predictor" class="text-neutral-100 font-mono text-sm hover:text-accent">strategy-predictor</a>
+          <span class="text-neutral-600 text-xs ml-2">Python / Go</span>
+          <p class="text-neutral-500 text-sm mt-1">LSTM + N-BEATS + XGBoost ensemble for DeFi yield prediction. Trained on real CoinGecko/DeFiLlama data. Go HTTP API.</p>
+        </div>
+        <div class="border border-neutral-800 rounded p-4 hover:border-neutral-700 transition-colors">
+          <a href="https://github.com/JKDasondee/wbc" class="text-neutral-100 font-mono text-sm hover:text-accent">wbc</a>
+          <span class="text-neutral-600 text-xs ml-2">Go</span>
+          <p class="text-neutral-500 text-sm mt-1">On-chain wallet behavior clustering. K-means + HDBSCAN from scratch. Etherscan API ingestion.</p>
+        </div>
+        <div class="border border-neutral-800 rounded p-4 hover:border-neutral-700 transition-colors">
+          <a href="https://github.com/JKDasondee/community-signal-engine" class="text-neutral-100 font-mono text-sm hover:text-accent">community-signal-engine</a>
+          <span class="text-neutral-600 text-xs ml-2">Python</span>
+          <p class="text-neutral-500 text-sm mt-1">Real-time community portfolio intelligence. Scrapes, scores, and ranks DeFi strategies.</p>
+        </div>
+      </div>
     </section>
 
     <section class="mb-14">
       <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Competitive Programming</h2>
       <table class="w-full text-sm">
-        <thead>
-          <tr class="text-neutral-500 border-b border-neutral-800">
-            <th class="text-left py-2 font-normal">Platform</th>
-            <th class="text-left py-2 font-normal">Rating</th>
-          </tr>
-        </thead>
         <tbody class="font-mono">
           <tr class="border-b border-neutral-900">
-            <td class="py-2 text-neutral-400">CodeChef</td>
+            <td class="py-2 text-neutral-500">CodeChef</td>
             <td class="py-2 text-neutral-100">6-star</td>
           </tr>
           <tr class="border-b border-neutral-900">
-            <td class="py-2 text-neutral-400">LeetCode</td>
+            <td class="py-2 text-neutral-500">LeetCode</td>
             <td class="py-2 text-neutral-100">Guardian (top 0.3%)</td>
           </tr>
           <tr>
-            <td class="py-2 text-neutral-400">AtCoder</td>
-            <td class="py-2 text-neutral-100">Global Rank #93</td>
+            <td class="py-2 text-neutral-500">AtCoder</td>
+            <td class="py-2 text-neutral-100">Global #93</td>
           </tr>
         </tbody>
       </table>
     </section>
 
     <section class="mb-14">
-      <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Experience</h2>
-      <div>
-        <p class="text-neutral-100 text-sm">Community Ops Engineer &mdash; Glider.Fi <span class="text-neutral-600">(a16z-backed)</span></p>
-        <p class="text-neutral-600 text-sm">2024 &ndash; 2026</p>
-      </div>
+      <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Open Source</h2>
+      <p class="text-sm">Contributed to <a href="https://github.com/chroma-core/chroma/pull/6851" class="text-accent hover:underline font-mono">chroma-core/chroma</a></p>
     </section>
 
     <section class="mb-14">
-      <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Stack</h2>
-      <p class="text-sm text-neutral-500 font-mono leading-relaxed">
-        Go / Python / TypeScript / PyTorch / spaCy / sentence-transformers / ChromaDB / FAISS / HuggingFace / FastAPI / React / Docker
-      </p>
+      <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Previously</h2>
+      <p class="text-neutral-100 text-sm">Community Ops Engineer &mdash; Glider.Fi <span class="text-neutral-600">(Dragonfly Capital)</span></p>
+      <p class="text-neutral-600 text-sm">Scaled community 0 to 44K. Built support platform, automation, intelligence reports.</p>
     </section>
 
-    <section>
-      <h2 class="font-mono text-sm text-neutral-500 uppercase tracking-widest mb-4">Links</h2>
-      <ul class="space-y-2 text-sm font-mono">
-        <li><a href="https://github.com/JKDasondee" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400">github.com/JKDasondee</a></li>
-        <li><a href="https://linkedin.com/in/jkdasondee" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400">linkedin.com/in/jkdasondee</a></li>
-        <li><a href="mailto:jkdasondee@gmail.com" class="text-neutral-100 underline underline-offset-4 decoration-neutral-700 hover:decoration-neutral-400">jkdasondee@gmail.com</a></li>
-      </ul>
-    </section>
+    <footer class="mt-16 pt-8 border-t border-neutral-900">
+      <div class="flex gap-6 text-sm font-mono">
+        <a href="https://github.com/JKDasondee" class="text-neutral-500 hover:text-accent">GitHub</a>
+        <a href="https://linkedin.com/in/jkdasondee" class="text-neutral-500 hover:text-accent">LinkedIn</a>
+        <a href="mailto:jkdasondee@gmail.com" class="text-neutral-500 hover:text-accent">Email</a>
+      </div>
+    </footer>
 
   </main>
 </body>
